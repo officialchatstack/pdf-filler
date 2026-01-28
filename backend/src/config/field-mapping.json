@@ -1,0 +1,17 @@
+{
+  "fields": [
+    {
+      "name": "Business Partner Name",
+      "label": "Business Partner Name",
+      "type": "text",
+      "x": 658,
+      "y": 1102,
+      "width": 300,
+      "height": 20,
+      "page": 0,
+      "fontSize": 12
+    }
+  ],
+  "note": "Generated using PDF Coordinate Finder tool"
+}
+
